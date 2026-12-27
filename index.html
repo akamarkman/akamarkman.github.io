@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chris Markman (akamarkman)</title>
+<meta name="description" content="Chris Markman, a digital librarian from Silicon Valley. Current projects: Terrapin Trail, Civic Cataloger, BiblioBots and MARCmin.">
+<meta property="og:title" content="Chris Markman (akamarkman)">
+<meta property="og:description" content="A digital librarian from Silicon Valley, and the things he's building right now.">
+<meta property="og:image" content="https://akamarkman.com/img/terrapin.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#f1f3ee; --card:#fbfcf9; --ink:#17221b; --ink-soft:#4b5a50; --green:#2f6b4a; --green-2:#1f4d35;
+    --rust:#a3401f; --line:#d4dacf; --grid:rgba(47,107,74,.07);
+    --shadow:0 1px 0 rgba(23,34,27,.04), 0 14px 30px -22px rgba(23,34,27,.55);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0; background:var(--paper); color:var(--ink); font-family:Inter,system-ui,sans-serif; font-size:16px; line-height:1.6;
+    background-image:linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+    background-size:28px 28px}
+  a{color:var(--green)}
+  .wrap{max-width:1040px; margin:0 auto; padding:0 24px 90px}
+  .mono{font-family:"Space Mono",monospace}
+
+  header{padding:72px 0 44px; border-bottom:2px solid var(--ink); display:grid; grid-template-columns:1fr auto; gap:28px; align-items:end}
+  .kicker{font-family:"Space Mono",monospace; font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--rust)}
+  h1{font-family:"Space Grotesk",sans-serif; font-weight:700; font-size:clamp(44px,7vw,76px); line-height:.98; letter-spacing:-.03em; margin:12px 0 0}
+  /* The cursor after the name. A hidden toy: clicking it shapeshifts it into the next style. */
+  h1 .cursor{display:inline-block; position:relative; width:.42em; height:.82em; margin-left:.08em; vertical-align:-.04em; cursor:pointer;
+    background:var(--green); animation:blink 1.1s steps(1) infinite;
+    transition:width .35s cubic-bezier(.5,1.6,.4,1), height .35s cubic-bezier(.5,1.6,.4,1), margin .35s, vertical-align .35s, background-color .35s, box-shadow .35s}
+  h1 .cursor.shift{animation:shift .45s ease-out}
+  @keyframes shift{0%{transform:scale(1)} 25%{transform:scale(1.35,.6) skewX(-12deg); filter:hue-rotate(90deg)} 55%{transform:scale(.7,1.3) skewX(8deg)} 100%{transform:scale(1)}}
+  h1 .cursor[data-style="bar"]{width:.09em; margin-left:.06em}
+  h1 .cursor[data-style="underline"]{height:.11em; vertical-align:-.08em; width:.5em}
+  h1 .cursor[data-style="hollow"]{background:transparent; box-shadow:inset 0 0 0 .055em var(--green)}
+  h1 .cursor[data-style="phosphor"]{background:#3ddc84; box-shadow:0 0 .12em #3ddc84, 0 0 .4em rgba(61,220,132,.55)}
+  h1 .cursor[data-style="rust"]{background:var(--rust); animation:pulse 1.6s ease-in-out infinite}
+  @keyframes blink{50%{opacity:0}}
+  @keyframes pulse{50%{opacity:.25}}
+  @media (prefers-reduced-motion:reduce){ h1 .cursor{animation:none !important} }
+  .lede{font-size:19px; color:var(--ink-soft); max-width:46ch; margin:18px 0 0}
+  .elsewhere{display:flex; flex-direction:column; gap:8px; font-family:"Space Mono",monospace; font-size:13px; text-align:right}
+  .elsewhere a{text-decoration:none; color:var(--ink); border-bottom:1px solid var(--green)}
+
+  h2{font-family:"Space Grotesk",sans-serif; font-size:26px; letter-spacing:-.01em; margin:54px 0 4px}
+  .sub{color:var(--ink-soft); margin:0}
+
+  .projects{display:grid; grid-template-columns:1fr 1fr; gap:26px; margin-top:22px}
+  .fig{display:flex; flex-direction:column; background:var(--card); border:1px solid var(--line); border-radius:14px; overflow:hidden;
+    box-shadow:var(--shadow); text-decoration:none; color:inherit; transition:transform .15s, border-color .15s}
+  .fig:hover{transform:translateY(-3px); border-color:var(--green)}
+  .shot{aspect-ratio:16/10; overflow:hidden; border-bottom:1px solid var(--line); background:#dfe4da}
+  .shot img{width:100%; height:100%; object-fit:cover; object-position:top left; display:block}
+  .body{padding:18px 20px 20px; display:flex; flex-direction:column; gap:8px; flex:1}
+  .caption{display:flex; justify-content:space-between; gap:12px; font-family:"Space Mono",monospace; font-size:11.5px; color:var(--ink-soft); letter-spacing:.04em}
+  .caption .tag{color:var(--rust); text-transform:uppercase; letter-spacing:.1em}
+  .fig h3{font-family:"Space Grotesk",sans-serif; font-size:24px; margin:0; letter-spacing:-.01em}
+  .fig p{margin:0; color:var(--ink-soft); font-size:15px}
+  .go{margin-top:auto; padding-top:8px; font-family:"Space Mono",monospace; font-size:12.5px; color:var(--green)}
+
+  .about{display:grid; grid-template-columns:1.3fr 1fr; gap:26px; margin-top:22px}
+  .panel{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:20px 22px; box-shadow:var(--shadow); color:var(--ink-soft); font-size:15.5px}
+  .panel b{color:var(--ink)}
+  .panel ul{margin:8px 0 0; padding-left:18px}
+  .panel li{margin:4px 0}
+
+  footer{margin-top:60px; padding-top:18px; border-top:1px solid var(--line); display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap;
+    font-family:"Space Mono",monospace; font-size:12px; color:var(--ink-soft)}
+
+  @media (max-width:760px){
+    header{grid-template-columns:1fr; padding-top:48px}
+    .elsewhere{flex-direction:row; flex-wrap:wrap; gap:16px; text-align:left}
+    .projects,.about{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div>
+      <div class="kicker">akamarkman &middot; Palo Alto, CA</div>
+      <h1>Chris Markman<span class="cursor" data-style="block" aria-hidden="true"></span></h1>
+      <p class="lede">Time-traveling, space-suit-wearing digital librarian from Silicon Valley. I build small, useful things out of libraries, archives and open data.</p>
+    </div>
+    <nav class="elsewhere" aria-label="Elsewhere">
+      <a href="https://bsky.app/profile/akamarkman.com">Bluesky &rarr;</a>
+      <a href="https://github.com/akamarkman">GitHub &rarr;</a>
+    </nav>
+  </header>
+
+  <h2 id="now">What I'm working on</h2>
+  <p class="sub">Four projects, all live and free to use.</p>
+
+  <div class="projects">
+    <a class="fig" href="https://terrapin-trail.com">
+      <div class="shot"><img src="img/terrapin.jpg" alt="Terrapin Trail: a band list, a year chart of shows and a tour picker in green on black" loading="lazy"></div>
+      <div class="body">
+        <div class="caption"><span>Fig. 1</span><span class="tag">Game</span></div>
+        <h3>Terrapin Trail</h3>
+        <p>Pick any band on the Live Music Archive, pick a year and a tour, and drive it: a comedic Oregon Trail-style road game with the real recordings playing in the van.</p>
+        <div class="go">terrapin-trail.com &rarr;</div>
+      </div>
+    </a>
+    <a class="fig" href="https://civic-cataloger.vercel.app">
+      <div class="shot"><img src="img/civic.jpg" alt="Civic Cataloger: 'Heard a number at city hall? Check it by text' beside a phone showing answers with sources" loading="lazy"></div>
+      <div class="body">
+        <div class="caption"><span>Fig. 2</span><span class="tag">Civic data</span></div>
+        <h3>Civic Cataloger</h3>
+        <p>Heard a number at city hall? Text a question and get real numbers from Bay Area city records and live 311 data, always with the source. Free, no app.</p>
+        <div class="go">civic-cataloger.vercel.app &rarr;</div>
+      </div>
+    </a>
+    <a class="fig" href="https://akamarkman.github.io/bibliobot-desktop/">
+      <div class="shot"><img src="img/bibliobots.jpg" alt="BiblioBots download page with Mac, Windows and Linux downloads" loading="lazy"></div>
+      <div class="body">
+        <div class="caption"><span>Fig. 3</span><span class="tag">Library tools</span></div>
+        <h3>BiblioBots</h3>
+        <p>Search every Bay Area library at once for books, movies on disc and video games, with copies on the shelf and drive time. A small desktop app for Mac, Windows and Linux.</p>
+        <div class="go">Download &rarr;</div>
+      </div>
+    </a>
+    <a class="fig" href="https://marcmin.com">
+      <div class="shot"><img src="img/marcmin.jpg" alt="MARCmin: Shelf-taught AI" loading="lazy"></div>
+      <div class="body">
+        <div class="caption"><span>Fig. 4</span><span class="tag">Research</span></div>
+        <h3>MARCmin</h3>
+        <p>Shelf-taught AI: smaller models that read can beat bigger models that memorize. A research project on small AI models that use library catalogs as their map.</p>
+        <div class="go">marcmin.com &rarr;</div>
+      </div>
+    </a>
+  </div>
+
+  <h2 id="about">About</h2>
+  <div class="about">
+    <div class="panel">
+      <p style="margin:0">I'm a librarian with the <b>Palo Alto City Library</b>, where I've spent years on library technology: robots, drones and coding programs for kids and adults, and the systems behind the catalog. On my own time I make tools that put library thinking (cataloging, sources, open access) to work on everyday questions.</p>
+    </div>
+    <div class="panel">
+      <b>Find me</b>
+      <ul>
+        <li><a href="https://bsky.app/profile/akamarkman.com">@akamarkman.com</a> on Bluesky</li>
+        <li><a href="https://github.com/akamarkman">github.com/akamarkman</a></li>
+        <li>Library robotics tutorials: <a href="https://github.com/PaloAltoLibrary">github.com/PaloAltoLibrary</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <footer>
+    <span>&copy; 2026 Chris Markman</span>
+    <span>akamarkman.com</span>
+  </footer>
+</div>
+<script>
+// Easter egg: click the cursor after the name and it shapeshifts into the next style.
+(function(){
+  const cursor = document.querySelector("h1 .cursor");
+  const styles = ["block", "bar", "underline", "hollow", "phosphor", "rust"];
+  cursor.addEventListener("click", () => {
+    cursor.dataset.style = styles[(styles.indexOf(cursor.dataset.style) + 1) % styles.length];
+    cursor.classList.remove("shift"); void cursor.offsetWidth; cursor.classList.add("shift");
+  });
+  cursor.addEventListener("animationend", (e) => { if (e.animationName === "shift") cursor.classList.remove("shift"); });
+})();
+</script>
+</body>
+</html>
