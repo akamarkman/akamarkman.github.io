@@ -6,8 +6,15 @@
 <title>Chris Markman (akamarkman)</title>
 <meta name="description" content="Chris Markman, a digital librarian from Silicon Valley. Current projects: Terrapin Trail, Civic Cataloger, BiblioBots and MARCmin, plus his writing on library technology.">
 <meta property="og:title" content="Chris Markman (akamarkman)">
-<meta property="og:description" content="A digital librarian from Silicon Valley, and the things he's building right now.">
-<meta property="og:image" content="https://akamarkman.com/img/terrapin.jpg">
+<meta property="og:description" content="A digital librarian from Silicon Valley: current projects, writing and talks.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://akamarkman.com/">
+<meta property="og:image" content="https://akamarkman.com/img/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Chris Markman, digital librarian, with his photo and akamarkman.com">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://akamarkman.com/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -89,6 +96,14 @@
   .book .ch b{color:var(--ink); font-weight:600}
   h3.list-head{font-family:"Space Mono",monospace; font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--rust); margin:34px 0 0; font-weight:400}
   @media (max-width:760px){ .books{grid-template-columns:1fr} .book{grid-template-columns:90px 1fr} .book img{width:90px} }
+
+  /* The Twitch show: one wide card, picture left. Recognition sits under it as a plain list. */
+  .wide{display:grid; grid-template-columns:44% 1fr; margin-top:22px}
+  .wide .shot{aspect-ratio:auto; border-bottom:0; border-right:1px solid var(--line); min-height:220px}
+  .wide .shot img{object-position:center}
+  .wide .links{display:flex; gap:18px; flex-wrap:wrap; margin-top:auto; padding-top:8px; font-family:"Space Mono",monospace; font-size:12.5px}
+  .wide .links a{color:var(--green)}
+  @media (max-width:760px){ .wide{grid-template-columns:1fr} .wide .shot{border-right:0; border-bottom:1px solid var(--line); min-height:0; aspect-ratio:16/9} }
 
   .about{display:grid; grid-template-columns:1.3fr 1fr; gap:26px; margin-top:22px}
   .panel{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:20px 22px; box-shadow:var(--shadow); color:var(--ink-soft); font-size:15.5px}
@@ -197,7 +212,7 @@
   <h3 class="list-head">Journal articles</h3>
   <ol class="pubs">
     <li><span class="yr">2023</span><span><a class="t" href="https://journal.code4lib.org/articles/17867">Beyond the Hype Cycle: Experiments with ChatGPT&#x27;s Advanced Data Analysis at the Palo Alto City Library</a><span class="by">M. Ryan Hess, Chris Markman &middot; <i>Code4Lib Journal, issue 58</i></span></span><span class="cites">cited 4&times;</span></li>
-    <li><span class="yr">2022</span><span><a class="t" href="https://doi.org/10.6017/ital.v41i3.15475">The First 500 Mistakes You Will Make While Streaming on Twitch.tv</a><span class="by">Chris Markman, Kasper Kimura, M. Wallner &middot; <i>Information Technology and Libraries 41(3)</i></span></span><span class="cites"></span></li>
+    <li><span class="yr">2022</span><span><a class="t" href="https://doi.org/10.6017/ital.v41i3.15475">The First 500 Mistakes You Will Make While Streaming on Twitch.tv</a><span class="by">Chris Markman, Kasper Kimura, Molly Wallner &middot; <i>Information Technology and Libraries 41(3)</i></span></span><span class="cites"></span></li>
     <li><span class="yr">2019</span><span><a class="t" href="https://doi.org/10.6017/ital.v38i4.11877">VR Hackfest</a><span class="by">Chris Markman, M. Ryan Hess, Dan Lou, Anh Nguyen &middot; <i>Information Technology and Libraries 38(4), pp. 6-13</i></span></span><span class="cites">cited 1&times;</span></li>
     <li><span class="yr">2016</span><span><a class="t" href="https://journal.code4lib.org/articles/11413">Measuring Library Vendor Cyber Security: Seven Easy Questions Every Librarian Can Ask</a><span class="by">Alex Caro, Chris Markman &middot; <i>Code4Lib Journal, issue 32</i></span></span><span class="cites">cited 9&times;</span></li>
     <li><span class="yr">2014</span><span><a class="t" href="https://doi.org/10.1045/march2014-markman">BitTorrent and Libraries: Cooperative Data Publishing, Management and Discovery</a><span class="by">Chris Markman, Constantine Zavras &middot; <i>D-Lib Magazine 20(3/4)</i></span></span><span class="cites">cited 10&times;</span></li>
@@ -214,6 +229,26 @@
     <li><span class="yr">2022</span><span><a class="t" href="https://internet-librarian.infotoday.com/2022/Chris-Markman.aspx">Virtual Event Opportunities &amp; Tools: Increase Equity, Access &amp; Engagement</a><span class="by"><i>Internet Librarian 2022, Monterey</i> &middot; with Julie Erickson</span></span><span class="cites"></span></li>
     <li><span class="yr">2018</span><span><a class="t" href="http://internet-librarian.infotoday.com/2018/Sessions/C103-Making-the-Library-Fun-and-Safe-12092.aspx">Making the Library Fun &amp; Safe!</a><span class="by"><i>Internet Librarian 2018, Monterey</i> &middot; with Nicole Goff, Caitlin Myers, Donna MacCartney</span></span><span class="cites"></span></li>
     <li><span class="yr">2016</span><span><a class="t" href="https://internet-librarian.infotoday.com/2016/Sessions/D203-Measuring-Vendor-Cybersecurity-9973.aspx">Measuring Vendor Cybersecurity</a><span class="by"><i>Internet Librarian 2016, Monterey</i></span></span><span class="cites"></span></li>
+  </ol>
+
+  <h2 id="streams">Streams &amp; recognition</h2>
+  <p class="sub">Library programs that went live, on stream and in Minecraft.</p>
+  <div class="fig wide">
+    <div class="shot"><img src="img/streams.jpg" alt="A library building made in Minecraft, from one of the library's streams" loading="lazy"></div>
+    <div class="body">
+      <div class="caption"><span>Since 2020</span><span class="tag">Twitch show</span></div>
+      <h3>Teach a Librarian How to Play Videogames</h3>
+      <p>When the pandemic closed the library's doors, Kasper Kimura, Molly Wallner and I took programs to Twitch: viewers picked the game and taught us to play it, live. More than 50 streams, plus a monthly Minecraft stream.</p>
+      <div class="links">
+        <a href="https://www.youtube.com/playlist?list=PLZNhiZR7Y6owITv9SIOSYY9RlbDQwCZ76">Watch past streams &rarr;</a>
+        <a href="https://www.twitch.tv/paloaltolibrary">Twitch channel &rarr;</a>
+        <a href="https://doi.org/10.6017/ital.v41i3.15475">What we learned &rarr;</a>
+      </div>
+    </div>
+  </div>
+  <ol class="pubs">
+    <li><span class="yr">2018</span><span><a class="t" href="http://internet-librarian.infotoday.com/2018/Sessions/C103-Making-the-Library-Fun-and-Safe-12092.aspx">Global Minecraft Mentor</a><span class="by"><i>Minecraft: Education Edition</i> &middot; teaching teens cybersecurity through Minecraft</span></span><span class="cites"></span></li>
+    <li><span class="yr">2018</span><span><a class="t" href="https://www.plpinfo.org/introducing-the-minecraft-cybersecurity-education-project/">Cybersecurity for Youth Using Minecraft</a><span class="by"><i>Pacific Library Partnership</i> &middot; state library (LSTA) grant program</span></span><span class="cites"></span></li>
   </ol>
 
   <h2 id="about">About</h2>
