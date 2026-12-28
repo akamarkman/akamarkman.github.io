@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chris Markman (akamarkman)</title>
-<meta name="description" content="Chris Markman, a digital librarian from Silicon Valley. Current projects: Terrapin Trail, Civic Cataloger, BiblioBots and MARCmin.">
+<meta name="description" content="Chris Markman, a digital librarian from Silicon Valley. Current projects: Terrapin Trail, Civic Cataloger, BiblioBots and MARCmin, plus his writing on library technology.">
 <meta property="og:title" content="Chris Markman (akamarkman)">
 <meta property="og:description" content="A digital librarian from Silicon Valley, and the things he's building right now.">
 <meta property="og:image" content="https://akamarkman.com/img/terrapin.jpg">
@@ -64,6 +64,19 @@
   .fig p{margin:0; color:var(--ink-soft); font-size:15px}
   .go{margin-top:auto; padding-top:8px; font-family:"Space Mono",monospace; font-size:12.5px; color:var(--green)}
 
+  /* Publications, set like a bibliography: year in the margin, linked title, authors and venue under it. */
+  .pubs{list-style:none; margin:22px 0 0; padding:6px 22px; background:var(--card); border:1px solid var(--line); border-radius:14px; box-shadow:var(--shadow)}
+  .pubs li{display:grid; grid-template-columns:64px 1fr auto; gap:6px 18px; padding:14px 0; border-bottom:1px dashed var(--line); align-items:baseline}
+  .pubs li:last-child{border-bottom:0}
+  .pubs .yr{font-family:"Space Mono",monospace; font-size:13px; color:var(--rust)}
+  .pubs .t{font-family:"Space Grotesk",sans-serif; font-weight:500; font-size:17px; color:var(--ink); text-decoration:none; border-bottom:1px solid transparent}
+  .pubs .t:hover{border-bottom-color:var(--green)}
+  .pubs .by{display:block; color:var(--ink-soft); font-size:14px; margin-top:2px}
+  .pubs .by i{color:var(--ink)}
+  .pubs .cites{font-family:"Space Mono",monospace; font-size:11.5px; color:var(--ink-soft); white-space:nowrap}
+  .more{margin:12px 0 0; font-family:"Space Mono",monospace; font-size:12.5px}
+  @media (max-width:760px){ .pubs li{grid-template-columns:48px 1fr} .pubs .cites{grid-column:2} }
+
   .about{display:grid; grid-template-columns:1.3fr 1fr; gap:26px; margin-top:22px}
   .panel{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:20px 22px; box-shadow:var(--shadow); color:var(--ink-soft); font-size:15.5px}
   .panel b{color:var(--ink)}
@@ -92,6 +105,7 @@
     <nav class="elsewhere" aria-label="Elsewhere">
       <a href="https://bsky.app/profile/akamarkman.com">Bluesky &rarr;</a>
       <a href="https://github.com/akamarkman">GitHub &rarr;</a>
+      <a href="#writing">Writing &darr;</a>
     </nav>
   </header>
 
@@ -137,6 +151,18 @@
     </a>
   </div>
 
+  <h2 id="writing">Writing</h2>
+  <p class="sub">Articles and a book chapter on library technology: AI, gaming, VR, cybersecurity and open data.</p>
+  <ol class="pubs">
+    <li><span class="yr">2023</span><span><a class="t" href="https://journal.code4lib.org/articles/17867">Beyond the Hype Cycle: Experiments with ChatGPT&#x27;s Advanced Data Analysis at the Palo Alto City Library</a><span class="by">M. Ryan Hess, Chris Markman &middot; <i>Code4Lib Journal, issue 58</i></span></span><span class="cites">cited 4&times;</span></li>
+    <li><span class="yr">2022</span><span><a class="t" href="https://doi.org/10.6017/ital.v41i3.15475">The First 500 Mistakes You Will Make While Streaming on Twitch.tv</a><span class="by">Chris Markman, Kasper Kimura, M. Wallner &middot; <i>Information Technology and Libraries 41(3)</i></span></span><span class="cites"></span></li>
+    <li><span class="yr">2020</span><span><a class="t" href="https://www.routledge.com/Cybersecurity-for-Information-Professionals-Concepts-and-Applications/Chang-Hawamdeh/p/book/9780367506971">MetaMinecraft: Cybersecurity Education Through Commercial Video Games</a><span class="by">Chris Markman &middot; <i>Cybersecurity for Information Professionals (Routledge), ch. 5, pp. 89-107</i></span></span><span class="cites">cited 1&times;</span></li>
+    <li><span class="yr">2019</span><span><a class="t" href="https://doi.org/10.6017/ital.v38i4.11877">VR Hackfest</a><span class="by">Chris Markman, M. Ryan Hess, Dan Lou, Anh Nguyen &middot; <i>Information Technology and Libraries 38(4), pp. 6-13</i></span></span><span class="cites">cited 1&times;</span></li>
+    <li><span class="yr">2016</span><span><a class="t" href="https://journal.code4lib.org/articles/11413">Measuring Library Vendor Cyber Security: Seven Easy Questions Every Librarian Can Ask</a><span class="by">Alex Caro, Chris Markman &middot; <i>Code4Lib Journal, issue 32</i></span></span><span class="cites">cited 9&times;</span></li>
+    <li><span class="yr">2014</span><span><a class="t" href="https://doi.org/10.1045/march2014-markman">BitTorrent and Libraries: Cooperative Data Publishing, Management and Discovery</a><span class="by">Chris Markman, Constantine Zavras &middot; <i>D-Lib Magazine 20(3/4)</i></span></span><span class="cites">cited 10&times;</span></li>
+  </ol>
+  <p class="more"><a href="https://scholar.google.com/citations?user=5ZVD3b4AAAAJ&amp;hl=en">All publications and citations on Google Scholar &rarr;</a></p>
+
   <h2 id="about">About</h2>
   <div class="about">
     <div class="panel">
@@ -147,6 +173,7 @@
       <ul>
         <li><a href="https://bsky.app/profile/akamarkman.com">@akamarkman.com</a> on Bluesky</li>
         <li><a href="https://github.com/akamarkman">github.com/akamarkman</a></li>
+        <li><a href="https://scholar.google.com/citations?user=5ZVD3b4AAAAJ&amp;hl=en">Google Scholar</a></li>
       </ul>
     </div>
   </div>
