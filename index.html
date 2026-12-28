@@ -96,6 +96,10 @@
   .panel ul{margin:8px 0 0; padding-left:18px}
   .panel li{margin:4px 0}
 
+  .me{display:grid; grid-template-columns:150px 1fr; gap:20px; align-items:start}
+  .me img{width:150px; height:150px; object-fit:cover; border-radius:12px; display:block; box-shadow:0 0 0 1px var(--line)}
+  @media (max-width:760px){ .me{grid-template-columns:96px 1fr; gap:14px} .me img{width:96px; height:96px} }
+
   footer{margin-top:60px; padding-top:18px; border-top:1px solid var(--line); display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap;
     font-family:"Space Mono",monospace; font-size:12px; color:var(--ink-soft)}
 
@@ -117,8 +121,10 @@
     </div>
     <nav class="elsewhere" aria-label="Elsewhere">
       <a href="https://bsky.app/profile/akamarkman.com">Bluesky &rarr;</a>
+      <a href="mailto:chris@akamarkman.com">Email &rarr;</a>
       <a href="https://github.com/akamarkman">GitHub &rarr;</a>
       <a href="#writing">Writing &darr;</a>
+      <a href="#talks">Talks &darr;</a>
     </nav>
   </header>
 
@@ -196,14 +202,28 @@
   </ol>
   <p class="more"><a href="https://scholar.google.com/citations?user=5ZVD3b4AAAAJ&amp;hl=en">All publications and citations on Google Scholar &rarr;</a></p>
 
+  <h2 id="talks">Talks</h2>
+  <p class="sub">Selected conference talks, from library cybersecurity to AI agents.</p>
+  <ol class="pubs">
+    <li><span class="yr">2025</span><span><a class="t" href="https://blog.bibliocommons.com/blog/discover-the-future-of-library-technology-at-bibliocon-25">Do Chatbots Dream of Electric Searches? AI Agent Browsers and the Sci-Fi Future of Information Interaction</a><span class="by"><i>BiblioCon &#x27;25, Toronto</i></span></span><span class="cites"></span></li>
+    <li><span class="yr">2025</span><span><a class="t" href="https://company.overdrive.com/2025/07/17/spotlight-sessions-at-digipalooza-2025-inspiration-meets-innovation/">AI in Action: Shaping the Future of Libraries</a><span class="by"><i>OverDrive Digipalooza 2025 (spotlight session)</i> &middot; with Justin Bumbico</span></span><span class="cites"></span></li>
+    <li><span class="yr">2025</span><span><a class="t" href="https://publish.illinois.edu/librarymakerspaces/lightning-talk-b/">Rebooting Digital Literacy: Transforming a Palo Alto City Library Computer Lab</a><span class="by"><i>National Library Makerspace Forum, Research Showcase (lightning talk)</i></span></span><span class="cites"></span></li>
+    <li><span class="yr">2024</span><span><a class="t" href="https://library.cityofpaloalto.org/blogs/post/ai-pacl-five-lessons-learned-in-2024/">AI @ PACL: Five Lessons Learned in 2024</a><span class="by"><i>BiblioCon 2024 (online)</i></span></span><span class="cites"></span></li>
+    <li><span class="yr">2022</span><span><a class="t" href="https://internet-librarian.infotoday.com/2022/Chris-Markman.aspx">Virtual Event Opportunities &amp; Tools: Increase Equity, Access &amp; Engagement</a><span class="by"><i>Internet Librarian 2022, Monterey</i> &middot; with Julie Erickson</span></span><span class="cites"></span></li>
+    <li><span class="yr">2018</span><span><a class="t" href="http://internet-librarian.infotoday.com/2018/Sessions/C103-Making-the-Library-Fun-and-Safe-12092.aspx">Making the Library Fun &amp; Safe!</a><span class="by"><i>Internet Librarian 2018, Monterey</i> &middot; with Nicole Goff, Caitlin Myers, Donna MacCartney</span></span><span class="cites"></span></li>
+    <li><span class="yr">2016</span><span><a class="t" href="https://internet-librarian.infotoday.com/2016/Sessions/D203-Measuring-Vendor-Cybersecurity-9973.aspx">Measuring Vendor Cybersecurity</a><span class="by"><i>Internet Librarian 2016, Monterey</i></span></span><span class="cites"></span></li>
+  </ol>
+
   <h2 id="about">About</h2>
   <div class="about">
-    <div class="panel">
+    <div class="panel me">
+      <img src="img/chris.jpg" alt="Chris Markman in a yellow jacket and green sunglasses, giving two thumbs up beside California poppies" loading="lazy">
       <p style="margin:0">I'm the Library Technology Admin for <b>Palo Alto City Library</b>, where I've spent 9 years building up the 5 branch system's Digital Services including coding programs for kids and adults, digital literacy initiatives, and the overall IT systems behind the catalog. On my own time I make tools that put library thinking (cataloging, sources, open access) to work on everyday questions.</p>
     </div>
     <div class="panel">
       <b>Find me</b>
       <ul>
+        <li><a href="mailto:chris@akamarkman.com">chris@akamarkman.com</a></li>
         <li><a href="https://bsky.app/profile/akamarkman.com">@akamarkman.com</a> on Bluesky</li>
         <li><a href="https://github.com/akamarkman">github.com/akamarkman</a></li>
         <li><a href="https://scholar.google.com/citations?user=5ZVD3b4AAAAJ&amp;hl=en">Google Scholar</a></li>
