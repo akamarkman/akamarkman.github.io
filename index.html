@@ -77,6 +77,19 @@
   .more{margin:12px 0 0; font-family:"Space Mono",monospace; font-size:12.5px}
   @media (max-width:760px){ .pubs li{grid-template-columns:48px 1fr} .pubs .cites{grid-column:2} }
 
+  /* Books Chris has chapters in: covers up front, above the article list. */
+  .books{display:grid; grid-template-columns:1fr 1fr; gap:26px; margin-top:22px}
+  .book{display:grid; grid-template-columns:120px 1fr; gap:20px; background:var(--card); border:1px solid var(--line); border-radius:14px; padding:20px;
+    box-shadow:var(--shadow); text-decoration:none; color:inherit; transition:transform .15s, border-color .15s}
+  .book:hover{transform:translateY(-3px); border-color:var(--green)}
+  .book img{width:120px; height:auto; display:block; border-radius:3px; box-shadow:0 10px 18px -10px rgba(23,34,27,.6), 0 0 0 1px rgba(23,34,27,.08)}
+  .book .body{padding:0}
+  .book h3{font-family:"Space Grotesk",sans-serif; font-size:19px; line-height:1.25; margin:0; letter-spacing:-.01em}
+  .book .ch{margin:0; font-size:14.5px; color:var(--ink-soft)}
+  .book .ch b{color:var(--ink); font-weight:600}
+  h3.list-head{font-family:"Space Mono",monospace; font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--rust); margin:34px 0 0; font-weight:400}
+  @media (max-width:760px){ .books{grid-template-columns:1fr} .book{grid-template-columns:90px 1fr} .book img{width:90px} }
+
   .about{display:grid; grid-template-columns:1.3fr 1fr; gap:26px; margin-top:22px}
   .panel{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:20px 22px; box-shadow:var(--shadow); color:var(--ink-soft); font-size:15.5px}
   .panel b{color:var(--ink)}
@@ -152,11 +165,31 @@
   </div>
 
   <h2 id="writing">Writing</h2>
-  <p class="sub">Articles and a book chapter on library technology: AI, gaming, VR, cybersecurity and open data.</p>
+  <p class="sub">Two book chapters and five journal articles on library technology: AI, gaming, VR, cybersecurity and open data.</p>
+  <div class="books">
+    <a class="book" href="https://alastore.ala.org/content/52-ready-use-gaming-programs-libraries">
+      <img src="img/book-ala.jpg" alt="Cover of 52 Ready-to-Use Gaming Programs for Libraries" loading="lazy">
+      <div class="body">
+        <div class="caption"><span>2020</span><span class="tag">ALA Editions</span></div>
+        <h3>52 Ready-to-Use Gaming Programs for Libraries</h3>
+        <p class="ch">My chapter: <b>Teach Young Patrons Cybersecurity Using Minecraft</b>. Edited by Ellyssa Kroski.</p>
+        <div class="go">ALA Store &rarr;</div>
+      </div>
+    </a>
+    <a class="book" href="https://www.routledge.com/Cybersecurity-for-Information-Professionals-Concepts-and-Applications/Chang-Hawamdeh/p/book/9780367506971">
+      <img src="img/book-routledge.jpg" alt="Cover of Cybersecurity for Information Professionals" loading="lazy">
+      <div class="body">
+        <div class="caption"><span>2020</span><span class="tag">Textbook</span></div>
+        <h3>Cybersecurity for Information Professionals</h3>
+        <p class="ch">My chapter: <b>MetaMinecraft: Cybersecurity Education Through Commercial Video Games</b>. Edited by Hsia-Ching Chang and Suliman Hawamdeh.</p>
+        <div class="go">Routledge &rarr;</div>
+      </div>
+    </a>
+  </div>
+  <h3 class="list-head">Journal articles</h3>
   <ol class="pubs">
     <li><span class="yr">2023</span><span><a class="t" href="https://journal.code4lib.org/articles/17867">Beyond the Hype Cycle: Experiments with ChatGPT&#x27;s Advanced Data Analysis at the Palo Alto City Library</a><span class="by">M. Ryan Hess, Chris Markman &middot; <i>Code4Lib Journal, issue 58</i></span></span><span class="cites">cited 4&times;</span></li>
     <li><span class="yr">2022</span><span><a class="t" href="https://doi.org/10.6017/ital.v41i3.15475">The First 500 Mistakes You Will Make While Streaming on Twitch.tv</a><span class="by">Chris Markman, Kasper Kimura, M. Wallner &middot; <i>Information Technology and Libraries 41(3)</i></span></span><span class="cites"></span></li>
-    <li><span class="yr">2020</span><span><a class="t" href="https://www.routledge.com/Cybersecurity-for-Information-Professionals-Concepts-and-Applications/Chang-Hawamdeh/p/book/9780367506971">MetaMinecraft: Cybersecurity Education Through Commercial Video Games</a><span class="by">Chris Markman &middot; <i>Cybersecurity for Information Professionals (Routledge), ch. 5, pp. 89-107</i></span></span><span class="cites">cited 1&times;</span></li>
     <li><span class="yr">2019</span><span><a class="t" href="https://doi.org/10.6017/ital.v38i4.11877">VR Hackfest</a><span class="by">Chris Markman, M. Ryan Hess, Dan Lou, Anh Nguyen &middot; <i>Information Technology and Libraries 38(4), pp. 6-13</i></span></span><span class="cites">cited 1&times;</span></li>
     <li><span class="yr">2016</span><span><a class="t" href="https://journal.code4lib.org/articles/11413">Measuring Library Vendor Cyber Security: Seven Easy Questions Every Librarian Can Ask</a><span class="by">Alex Caro, Chris Markman &middot; <i>Code4Lib Journal, issue 32</i></span></span><span class="cites">cited 9&times;</span></li>
     <li><span class="yr">2014</span><span><a class="t" href="https://doi.org/10.1045/march2014-markman">BitTorrent and Libraries: Cooperative Data Publishing, Management and Discovery</a><span class="by">Chris Markman, Constantine Zavras &middot; <i>D-Lib Magazine 20(3/4)</i></span></span><span class="cites">cited 10&times;</span></li>
