@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://akamarkman.com/sitemap.xml
